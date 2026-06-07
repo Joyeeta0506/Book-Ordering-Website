@@ -28,7 +28,7 @@ const MyOrders = () => {
         }
         console.log('tokentoken',token)
 
-        const res = await axios.get('https://book-ordering-system-backend.vercel.app//api/orders/myorders', {
+        const res = await axios.get('https://book-ordering-system-backend.vercel.app/api/orders/myorders', {
           headers: { Authorization: `Bearer ${token}` }
         });
         
@@ -109,7 +109,7 @@ const MyOrders = () => {
                     {order.orderItems.map((item, idx) => (
                       <div key={idx} className="flex items-center gap-6 group/item">
                         <div className="w-16 h-24 bg-slate-50 rounded-xl overflow-hidden flex-shrink-0 shadow-sm border border-purple-50 group-hover/item:scale-105 transition-transform">
-                          <img src={`https://book-ordering-system-backend.vercel.app//uploads/${item.image}`} alt="" className="w-full h-full object-cover" />
+                          <img src={`https://book-ordering-system-backend.vercel.app/uploads/${item.image}`} alt="" className="w-full h-full object-cover" />
                         </div>
                         <div>
                           <h4 className="font-bold text-slate-800 text-base leading-tight line-clamp-1">{item.title}</h4>

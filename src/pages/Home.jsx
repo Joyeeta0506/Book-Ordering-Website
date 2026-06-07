@@ -18,8 +18,8 @@ const Home = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const booksRes = await axios.get('https://book-ordering-system-backend.vercel.app//api/admin/books');
-        const catsRes = await axios.get('https://book-ordering-system-backend.vercel.app//api/admin/categories');
+        const booksRes = await axios.get('https://book-ordering-system-backend.vercel.app/api/admin/books');
+        const catsRes = await axios.get('https://book-ordering-system-backend.vercel.app/api/admin/categories');
         setBooks(booksRes.data.data);
         setCategories(catsRes.data);
       } catch (err) { console.error(err); }

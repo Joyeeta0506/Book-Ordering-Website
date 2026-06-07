@@ -17,7 +17,7 @@ const BookDetails = () => {
   useEffect(() => {
     const fetchBook = async () => {
       try {
-        const res = await axios.get(`https://book-ordering-system-backend.vercel.app//api/admin/books/${id}`);
+        const res = await axios.get(`https://book-ordering-system-backend.vercel.app/api/admin/books/${id}`);
         setBook(res.data.data);
         setLoading(false);
       } catch (err) {
@@ -48,7 +48,7 @@ const BookDetails = () => {
                 </div>
             )}
             <img 
-              src={`https://book-ordering-system-backend.vercel.app//uploads/${book.image}`} 
+              src={`https://book-ordering-system-backend.vercel.app/uploads/${book.image}`} 
               alt={book.title} 
               className="w-full max-h-[500px] object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-500"
             />
