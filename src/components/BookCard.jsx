@@ -8,7 +8,7 @@ const BookCard = ({ book }) => {
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
 
-  const imageUrl = `https//your-backend.vercel.app/uploads/${book.image}`;
+  const imageUrl = `https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/uploads/${book.image}`;
   const liked = isInWishlist(book._id);
 
   return (

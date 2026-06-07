@@ -11,8 +11,8 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     const endpoint = isAdmin 
-      ? 'https//your-backend.vercel.app/api/admin/admin-login' 
-      : 'https//your-backend.vercel.app/api/auth/login';
+      ? 'https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/api/admin/admin-login' 
+      : 'https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/api/auth/login';
 
     try {
       const res = await axios.post(endpoint, formData);
