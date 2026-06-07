@@ -23,7 +23,7 @@ const ManageBooks = () => {
 
     const fetchBooks = async () => {
         try {
-            const res = await axios.get('https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/api/admin/books');
+            const res = await axios.get('https://book-ordering-system-backend.vercel.app//api/admin/books');
             setBooks(res.data.data);
         } catch (err) {
             console.error("Error fetching books", err);
@@ -32,7 +32,7 @@ const ManageBooks = () => {
 
     const fetchCategories = async () => {
         try {
-            const res = await axios.get('https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/api/admin/categories');
+            const res = await axios.get('https://book-ordering-system-backend.vercel.app//api/admin/categories');
             setCategories(res.data);
         } catch (err) {
             console.error("Error fetching categories", err);
@@ -53,7 +53,7 @@ const ManageBooks = () => {
         data.append('image', imageFile); 
 
         try {
-            const response = await axios.post('https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/api/admin/books', data, {
+            const response = await axios.post('https://book-ordering-system-backend.vercel.app//api/admin/books', data, {
                 headers: {
                     'Content-Type': 'multipart/form-data'
                 }
@@ -156,7 +156,7 @@ const ManageBooks = () => {
                             <tr key={book._id} className="hover:bg-blue-50/30 transition">
                                 <td className="p-5 flex items-center gap-4">
                                     <div className="w-12 h-16 bg-gray-100 rounded-lg overflow-hidden shadow-sm flex-shrink-0">
-                                        <img src={`https://book-ordering-system-backend-prxxy70fk-shikha230s-projects.vercel.app/uploads/${book.image}`} className="w-full h-full object-cover" alt="" />
+                                        <img src={`https://book-ordering-system-backend.vercel.app//uploads/${book.image}`} className="w-full h-full object-cover" alt="" />
                                     </div>
                                     <div>
                                         <p className="font-bold text-gray-800">{book.title}</p>
