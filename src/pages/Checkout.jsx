@@ -70,7 +70,7 @@ const Checkout = () => {
             totalPrice: totalPrice
         };
 
-        await axios.post('http://localhost:5000/api/orders', orderData, {
+        await axios.post('http://https://your-backend.vercel.app/api/orders', orderData, {
             headers: { Authorization: `Bearer ${token}` }
         });
 
@@ -241,7 +241,7 @@ const Checkout = () => {
                 {cart.map(item => (
                   <div key={item._id} className="flex gap-4 items-center">
                     <div className="w-14 h-20 bg-slate-50 rounded-xl overflow-hidden shadow-sm">
-                      <img src={`http://localhost:5000/uploads/${item.image}`} className="w-full h-full object-cover" alt="" />
+                      <img src={`http://https://your-backend.vercel.app/uploads/${item.image}`} className="w-full h-full object-cover" alt="" />
                     </div>
                     <div className="flex-1">
                        <p className="font-bold text-sm text-slate-800 line-clamp-1">{item.title}</p>

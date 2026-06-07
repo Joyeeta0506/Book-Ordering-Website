@@ -11,8 +11,8 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     const endpoint = isAdmin 
-      ? 'http://localhost:5000/api/admin/admin-login' 
-      : 'http://localhost:5000/api/auth/login';
+      ? 'http://https://your-backend.vercel.app/api/admin/admin-login' 
+      : 'http://https://your-backend.vercel.app/api/auth/login';
 
     try {
       const res = await axios.post(endpoint, formData);

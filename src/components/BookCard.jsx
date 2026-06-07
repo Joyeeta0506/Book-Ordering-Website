@@ -8,7 +8,7 @@ const BookCard = ({ book }) => {
   const { addToCart } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
 
-  const imageUrl = `http://localhost:5000/uploads/${book.image}`;
+  const imageUrl = `http://https://your-backend.vercel.app/uploads/${book.image}`;
   const liked = isInWishlist(book._id);
 
   return (
@@ -41,7 +41,6 @@ const BookCard = ({ book }) => {
           </div>
         )}
 
-        {/* --- VIEW DETAILS LINK (EYE ICON) --- */}
         <Link 
           to={`/book/${book._id}`}
           className="absolute bottom-4 right-4 z-20 bg-white/90 backdrop-blur-md text-purple-600 rounded-full p-3 shadow-lg opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-gradient-to-r hover:from-purple-600 hover:to-pink-600 hover:text-white flex items-center justify-center"
@@ -50,7 +49,6 @@ const BookCard = ({ book }) => {
         </Link>
       </div>
       
-      {/* --- CONTENT SECTION --- */}
       <div className="p-6 flex flex-col flex-1">
         <span className="text-[10px] font-black text-purple-400 uppercase tracking-[0.2em] mb-2">
           {book.category?.name || "Collection"}

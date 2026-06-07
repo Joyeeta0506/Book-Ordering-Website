@@ -19,7 +19,7 @@ const ManageUsers = () => {
 
     const fetchUsers = async () => {
         try {
-            const res = await axios.get('http://localhost:5000/api/auth/users', getAuthHeader());
+            const res = await axios.get('http://https://your-backend.vercel.app/api/auth/users', getAuthHeader());
             setUsers(res.data.data);
             setLoading(false);
         } catch (err) {
@@ -34,7 +34,7 @@ const ManageUsers = () => {
     const deleteUser = async (id) => {
         if(window.confirm("Are you sure you want to delete this user?")) {
             try {
-                await axios.delete(`http://localhost:5000/api/auth/users/${id}`, getAuthHeader());
+                await axios.delete(`http://https://your-backend.vercel.app/api/auth/users/${id}`, getAuthHeader());
                 
                 setUsers(users.filter(user => user._id !== id));
                 alert("User removed successfully");
