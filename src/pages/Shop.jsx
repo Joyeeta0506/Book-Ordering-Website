@@ -18,8 +18,8 @@ const Shop = () => {
         setLoading(true);
         // Dono APIs ko ek saath call kar rahe hain
         const [booksRes, catsRes] = await Promise.all([
-          axios.get('http://https://your-backend.vercel.app/api/admin/books'),
-          axios.get('http://https://your-backend.vercel.app/api/admin/categories')
+          axios.get('https//your-backend.vercel.app/api/admin/books'),
+          axios.get('https//your-backend.vercel.app/api/admin/categories')
         ]);
 
         // Backend response format: booksRes.data.data

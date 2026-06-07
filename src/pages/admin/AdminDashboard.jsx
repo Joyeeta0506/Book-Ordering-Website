@@ -10,7 +10,7 @@ const AdminDashboard = () => {
         const fetchDashboardData = async () => {
             try {
                 const token = localStorage.getItem('token');
-                const res = await axios.get('http://https://your-backend.vercel.app/api/admin/dashboard-stats', {
+                const res = await axios.get('https//your-backend.vercel.app/api/admin/dashboard-stats', {
                     headers: { Authorization: `Bearer ${token}` }
                 });
                 setData(res.data);
@@ -83,7 +83,7 @@ const AdminDashboard = () => {
                                     <tr key={book._id} className="hover:bg-slate-50 transition">
                                         <td className="p-4 flex items-center gap-3">
                                             <img 
-                                                src={book.image ? `http://https://your-backend.vercel.app/uploads/${book.image}` : 'https://via.placeholder.com/40x50'} 
+                                                src={book.image ? `https//your-backend.vercel.app/uploads/${book.image}` : 'https://via.placeholder.com/40x50'} 
                                                 className="w-10 h-12 object-cover rounded shadow-sm border" 
                                                 alt={book.title} 
                                             />

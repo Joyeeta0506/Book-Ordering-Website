@@ -16,7 +16,7 @@ const ManageOrders = () => {
 
     const fetchOrders = async () => {
         try {
-            const res = await axios.get('http://https://your-backend.vercel.app/api/orders/admin/all', getAuthHeader());
+            const res = await axios.get('https//your-backend.vercel.app/api/orders/admin/all', getAuthHeader());
             setOrders(res.data.orders);
             setLoading(false);
         } catch (err) {
@@ -27,7 +27,7 @@ const ManageOrders = () => {
 
     const updateStatus = async (orderId, newStatus) => {
         try {
-            await axios.put(`http://https://your-backend.vercel.app/api/orders/admin/${orderId}`, 
+            await axios.put(`https//your-backend.vercel.app/api/orders/admin/${orderId}`, 
                 { status: newStatus }, 
                 getAuthHeader()
             );

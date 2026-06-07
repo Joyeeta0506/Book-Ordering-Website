@@ -53,7 +53,7 @@ const Cart = () => {
                                 <div key={item._id} className="group flex flex-col sm:flex-row items-center gap-6 p-6 bg-white border border-purple-50 rounded-[2.5rem] hover:shadow-xl hover:shadow-purple-50 transition-all duration-500">
                                     <div className="w-24 h-32 bg-slate-50 rounded-2xl overflow-hidden flex-shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                                         <img 
-                                            src={`http://https://your-backend.vercel.app/uploads/${item.image}`} 
+                                            src={`https//your-backend.vercel.app/uploads/${item.image}`} 
                                             className="w-full h-full object-cover" 
                                             alt={item.title} 
                                         />

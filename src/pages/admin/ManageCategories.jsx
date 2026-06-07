@@ -11,7 +11,7 @@ const ManageCategories = () => {
 
     const fetchCategories = async () => {
         try {
-            const res = await axios.get('http://https://your-backend.vercel.app/api/admin/categories');
+            const res = await axios.get('https//your-backend.vercel.app/api/admin/categories');
             setCategories(res.data);
         } catch (err) {
             console.error("Error fetching categories");
@@ -21,7 +21,7 @@ const ManageCategories = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         try {
-            await axios.post('http://https://your-backend.vercel.app/api/admin/categories', { name });
+            await axios.post('https//your-backend.vercel.app/api/admin/categories', { name });
             alert("Category Added!");
             setName('');
             fetchCategories();
