@@ -30,9 +30,7 @@ const BookDetails = () => {
 
   if (loading) return <div className="min-h-screen flex items-center justify-center">Loading...</div>;
   if (!book) return <div className="min-h-screen flex items-center justify-center">Book Not Found</div>;
-
   const liked = isInWishlist(book._id);
-
   return (
     <div className="min-h-screen bg-white pb-20">
       <div className="max-w-7xl mx-auto px-6 pt-32">
